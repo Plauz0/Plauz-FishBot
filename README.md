@@ -7,3 +7,5 @@
 [Скачать витрину / Download the showcase](https://github.com/Plauz0/Plauz-FishBot/releases/latest)
 
 ![Интерфейс с демонстрационным ID / Preview with a fictional PC ID](preview.png)
+
+[Видео на YouTube / Gameplay on YouTube](https://youtube.com/shorts/YdM3r-ngoTA)
